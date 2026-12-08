@@ -8,7 +8,6 @@ This recipe is taken from [this YouTube video](https://www.youtube.com/watch?v=5
 - [ ] 2-3 bunches bok choy, sliced in half
 - [ ] 1 green onion, thinly sliced
 - [ ] 1 bunch cilantro, chopped
-- [ ] 1/3 tsp salt
 - [ ] 2 cloves garlic, minced
 - [ ] 2 Tbsp soy sauce
 - [ ] 2 tsp sesame oil
@@ -23,5 +22,5 @@ This recipe is taken from [this YouTube video](https://www.youtube.com/watch?v=5
 - [ ] Boil a pot of water. Add noodles for one minute. Then add bok choy for one minute.
 - [ ] Strain bok choy & noodles. Divide in half and place into each bowl from earlier. Mix
 - [ ] Heat oil in a saucepan
-- [ ] Top noodles with cilantro, chili flakes, white sesame seeds, and garlic
+- [ ] Top noodles with cilantro, green onion, chili flakes, white sesame seeds, and garlic
 - [ ] Drizzle hot oil onto noodles
